@@ -8,7 +8,7 @@ class Solution {
                 left++;
             } else if (arr[right] == 1) {
                 right--;
-            } else {
+            } else {           //swapping yayy
                 int temp = arr[left];
                 arr[left] = arr[right];
                 arr[right] = temp;
